@@ -4,14 +4,15 @@
 
 Kumusta!? I'm Janry, a developer from the Philippines with 2+ years of building web apps in Vue and Nuxt. I care about apps that feel fast and simple to use, and lately I've been sneaking into the backend too. 
 
-- 🚚 Building a transportation management system at **KargaX**
-- 🎓 Computer Programming Technology, **Universidad De Manila (UDM)**, 2019–2023
-- 🌱 Currently learning NestJS, Prisma and Bun
+- Building a transportation management system at **KargaX**
+- Computer Programming Technology, **Universidad De Manila (UDM)**, 2019–2023
+- Currently learning NestJS, Prisma and Bun
 
 <br />
 
 **Frontend**
 
+<div>
 <img src="https://img.shields.io/badge/Vue-0A0C09?style=flat-square&logo=vuedotjs&logoColor=5B91A3" alt="Vue" />
 <img src="https://img.shields.io/badge/Nuxt-0A0C09?style=flat-square&logo=nuxt&logoColor=5B91A3" alt="Nuxt" />
 <img src="https://img.shields.io/badge/Nuxt_UI-0A0C09?style=flat-square&logo=nuxt&logoColor=5B91A3" alt="Nuxt UI" />
