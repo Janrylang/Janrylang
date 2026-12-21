@@ -4,9 +4,9 @@
 
 Kumusta!? I'm Janry, a developer from the Philippines with 2+ years of building web apps in Vue and Nuxt. I care about apps that feel fast and simple to use, and lately I've been sneaking into the backend too. 
 
-- 🚚 Building a transportation management system at **KargaX**
-- 🎓 Computer Programming Technology, **Universidad De Manila (UDM)**, 2019–2023
-- 🌱 Currently learning NestJS, Prisma and Bun
+- Building a transportation management system at **KargaX**
+- Computer Programming Technology, **Universidad De Manila (UDM)**, 2019–2023
+- Currently learning NestJS, Prisma and Bun
 
 <br />
 
@@ -25,6 +25,8 @@ Kumusta!? I'm Janry, a developer from the Philippines with 2+ years of building 
 <img src="https://img.shields.io/badge/Chart.js-0A0C09?style=flat-square&logo=chartdotjs&logoColor=5B91A3" alt="Chart.js" />
 </div>
 
+<br>
+
 **Backend**
 
 <div>
@@ -32,6 +34,8 @@ Kumusta!? I'm Janry, a developer from the Philippines with 2+ years of building 
 <img src="https://img.shields.io/badge/Prisma-0A0C09?style=flat-square&logo=prisma&logoColor=5B91A3" alt="Prisma" />
 <img src="https://img.shields.io/badge/Bun-0A0C09?style=flat-square&logo=bun&logoColor=5B91A3" alt="Bun" />
 </div>
+
+<br>
 
 **Tools**
 
