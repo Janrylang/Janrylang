@@ -1,66 +1,50 @@
-<h2 align="center">Hi there👋, I'm Janry </h2>
-<h3 align="center"> Frontend Developer with 2+ years of experience specializing in Vue.js and Nuxt.js, building scalable web
-applications focused on performance and user experience.
-</h3>
+<img src="./assets/banner.svg" alt="Hi, I'm Janry. Frontend developer · Vue & Nuxt · Philippines" width="100%" />
 
-<br>
+### Hey there 👋
 
-<h4 align="center"> Check out my portfolio! <br> 
-  https://janryyy-portfolio.vercel.app/ 
-</h4>
+Kumusta!? I'm Janry, a developer from the Philippines with 2+ years of building web apps in Vue and Nuxt. I care about apps that feel fast and simple to use, and lately I've been sneaking into the backend too. 
 
-<br>
+- 🚚 Building a transportation management system at **KargaX**
+- 🎓 Computer Programming Technology, **Universidad De Manila (UDM)**, 2019–2023
+- 🌱 Currently learning NestJS, Prisma and Bun
 
-<h4 align="center"> Technologies I use </h4>
+<br />
 
-<!-- Tech Stack -->
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="40" alt="vuejs" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nuxtjs/nuxtjs-original.svg" height="40" alt="nuxtjs" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="40" alt="tailwindcss" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuetify/vuetify-original.svg" height="40" alt="vuetify" />
-  <img width="12" />
-  <br>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" height="40" alt="vite" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="40" alt="canva" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/github/white" height="40" alt="github" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/openai.svg" height="40" alt="ChatGPT" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/anthropic/white" height="40" alt="Anthropic" />
-  <img width="12" />
-</div>
+**Frontend**
 
-<h4 align="center">🌐 Connect with me</h4>
+<img src="https://img.shields.io/badge/Vue-0A0C09?style=flat-square&logo=vuedotjs&logoColor=5B91A3" alt="Vue" />
+<img src="https://img.shields.io/badge/Nuxt-0A0C09?style=flat-square&logo=nuxt&logoColor=5B91A3" alt="Nuxt" />
+<img src="https://img.shields.io/badge/Nuxt_UI-0A0C09?style=flat-square&logo=nuxt&logoColor=5B91A3" alt="Nuxt UI" />
+<img src="https://img.shields.io/badge/TypeScript-0A0C09?style=flat-square&logo=typescript&logoColor=5B91A3" alt="TypeScript" />
+<img src="https://img.shields.io/badge/JavaScript-0A0C09?style=flat-square&logo=javascript&logoColor=5B91A3" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-0A0C09?style=flat-square&logo=tailwindcss&logoColor=5B91A3" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/HTML-0A0C09?style=flat-square&logo=html5&logoColor=5B91A3" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-0A0C09?style=flat-square&logo=css&logoColor=5B91A3" alt="CSS" />
+<img src="https://img.shields.io/badge/Leaflet-0A0C09?style=flat-square&logo=leaflet&logoColor=5B91A3" alt="Leaflet" />
+<img src="https://img.shields.io/badge/Chart.js-0A0C09?style=flat-square&logo=chartdotjs&logoColor=5B91A3" alt="Chart.js" />
 
-<div align="center">
-<div align="center">
-  <a href="https://www.linkedin.com/in/agno-janry/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="40" alt="linkedin" /></a>&nbsp;&nbsp;
-  <a href="https://www.facebook.com/PapaFrankuuu" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" height="40" alt="facebook" /></a>&nbsp;&nbsp;
-  <a href="https://www.instagram.com/janryagno" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" height="40" alt="instagram" /></a>&nbsp;&nbsp;
-  <a href="mailto:janry2218@gmail.com"><img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" height="40" alt="gmail" /></a>
-</div>
-</div>
+**Backend**
 
-[![](https://visitcount.itsvg.in/api?id=Janrylang&icon=0&color=0)](https://visitcount.itsvg.in)
+<img src="https://img.shields.io/badge/NestJS-0A0C09?style=flat-square&logo=nestjs&logoColor=5B91A3" alt="NestJS" />
+<img src="https://img.shields.io/badge/Prisma-0A0C09?style=flat-square&logo=prisma&logoColor=5B91A3" alt="Prisma" />
+<img src="https://img.shields.io/badge/Bun-0A0C09?style=flat-square&logo=bun&logoColor=5B91A3" alt="Bun" />
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Tools**
+
+<img src="https://img.shields.io/badge/Git-0A0C09?style=flat-square&logo=git&logoColor=5B91A3" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-0A0C09?style=flat-square&logo=github&logoColor=5B91A3" alt="GitHub" />
+<img src="https://img.shields.io/badge/Biome-0A0C09?style=flat-square&logo=biome&logoColor=5B91A3" alt="Biome" />
+<img src="https://img.shields.io/badge/Lefthook-0A0C09?style=flat-square&logo=lefthook&logoColor=5B91A3" alt="Lefthook" />
+<img src="https://img.shields.io/badge/Vite-0A0C09?style=flat-square&logo=vite&logoColor=5B91A3" alt="Vite" />
+<img src="https://img.shields.io/badge/Figma-0A0C09?style=flat-square&logo=figma&logoColor=5B91A3" alt="Figma" />
+<img src="https://img.shields.io/badge/Claude-0A0C09?style=flat-square&logo=claude&logoColor=5B91A3" alt="Claude" />
+
+<br />
+
+### Say hi
+
+<a href="https://janryyy-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-5B91A3?style=flat-square&logo=vercel&logoColor=F5F5F5" alt="Portfolio" /></a>
+<a href="mailto:janry2218@gmail.com"><img src="https://img.shields.io/badge/Email-5B91A3?style=flat-square&logo=gmail&logoColor=F5F5F5" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/agno-janry/"><img src="https://img.shields.io/badge/LinkedIn-5B91A3?style=flat-square" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/janryagno"><img src="https://img.shields.io/badge/Instagram-5B91A3?style=flat-square&logo=instagram&logoColor=F5F5F5" alt="Instagram" /></a>
+<a href="https://www.facebook.com/PapaFrankuuu"><img src="https://img.shields.io/badge/Facebook-5B91A3?style=flat-square&logo=facebook&logoColor=F5F5F5" alt="Facebook" /></a>
