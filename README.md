@@ -1,4 +1,4 @@
-<img src="./assets/Janrylang-repo.svg" alt="Hello, kumusta! I'm Janry. · Vue & Nuxt · Philippines" width="100%" />
+<img src="./assets/banner.svg.svg" alt="Hello, kumusta! I'm Janry. · Vue & Nuxt · Philippines" width="100%" />
 
 ### Hey there 👋
 
@@ -10,7 +10,7 @@ Kumusta!? I'm Janry, a developer from the Philippines with 2+ years of building 
 
 <br />
 
-**Frontend**
+**Frontend:**
 
 <div>
 <img src="https://img.shields.io/badge/Vue-0A0C09?style=flat-square&logo=vuedotjs&logoColor=5B91A3" alt="Vue" />
@@ -24,13 +24,13 @@ Kumusta!? I'm Janry, a developer from the Philippines with 2+ years of building 
 <img src="https://img.shields.io/badge/Leaflet-0A0C09?style=flat-square&logo=leaflet&logoColor=5B91A3" alt="Leaflet" />
 <img src="https://img.shields.io/badge/Chart.js-0A0C09?style=flat-square&logo=chartdotjs&logoColor=5B91A3" alt="Chart.js" />
 
-**Backend**
+**Backend:**
 
 <img src="https://img.shields.io/badge/NestJS-0A0C09?style=flat-square&logo=nestjs&logoColor=5B91A3" alt="NestJS" />
 <img src="https://img.shields.io/badge/Prisma-0A0C09?style=flat-square&logo=prisma&logoColor=5B91A3" alt="Prisma" />
 <img src="https://img.shields.io/badge/Bun-0A0C09?style=flat-square&logo=bun&logoColor=5B91A3" alt="Bun" />
 
-**Tools**
+**Tools:**
 
 <img src="https://img.shields.io/badge/Git-0A0C09?style=flat-square&logo=git&logoColor=5B91A3" alt="Git" />
 <img src="https://img.shields.io/badge/GitHub-0A0C09?style=flat-square&logo=github&logoColor=5B91A3" alt="GitHub" />
