@@ -1,4 +1,4 @@
-<img src="./assets/banner.svg.svg" alt="Hello, kumusta! I'm Janry. · Vue & Nuxt · Philippines" width="100%" />
+<img src="./assets/banner.svg" alt="Hello, kumusta! I'm Janry. · Vue & Nuxt · Philippines" width="100%" />
 
 ### Hey there 👋
 
