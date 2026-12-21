@@ -1,4 +1,4 @@
-<img src="./assets/Janrylang-repo.svg" alt="Hi, I'm Janry. Frontend developer · Vue & Nuxt · Philippines" width="100%" />
+<img src="./assets/Janrylang-repo.svg" alt="Hello, kumusta! I'm Janry. · Vue & Nuxt · Philippines" width="100%" />
 
 ### Hey there 👋
 
