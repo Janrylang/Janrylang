@@ -1,13 +1,50 @@
-# 💫 About Me:
-Smol-brain web developer ;_;
+<img src="./assets/Janrylang-repo.svg" alt="Hi, I'm Janry. Frontend developer · Vue & Nuxt · Philippines" width="100%" />
 
+### Hey there 👋
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Janry Agno) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/janryagno) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:janry2218@gmail.com) 
+Kumusta!? I'm Janry, a developer from the Philippines with 2+ years of building web apps in Vue and Nuxt. I care about apps that feel fast and simple to use, and lately I've been sneaking into the backend too. 
 
-# 💻 Tech Stack:
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Nuxt JS](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxt.js&logoColor=#00DC82) ![Vuetify](https://img.shields.io/badge/Vuetify-1867C0?style=for-the-badge&logo=vuetify&logoColor=AEDDFF) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+- 🚚 Building a transportation management system at **KargaX**
+- 🎓 Computer Programming Technology, **Universidad De Manila (UDM)**, 2019–2023
+- 🌱 Currently learning NestJS, Prisma and Bun
 
-[![](https://visitcount.itsvg.in/api?id=Janrylang&icon=0&color=0)](https://visitcount.itsvg.in)
+<br />
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Frontend**
+
+<img src="https://img.shields.io/badge/Vue-0A0C09?style=flat-square&logo=vuedotjs&logoColor=5B91A3" alt="Vue" />
+<img src="https://img.shields.io/badge/Nuxt-0A0C09?style=flat-square&logo=nuxt&logoColor=5B91A3" alt="Nuxt" />
+<img src="https://img.shields.io/badge/Nuxt_UI-0A0C09?style=flat-square&logo=nuxt&logoColor=5B91A3" alt="Nuxt UI" />
+<img src="https://img.shields.io/badge/TypeScript-0A0C09?style=flat-square&logo=typescript&logoColor=5B91A3" alt="TypeScript" />
+<img src="https://img.shields.io/badge/JavaScript-0A0C09?style=flat-square&logo=javascript&logoColor=5B91A3" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-0A0C09?style=flat-square&logo=tailwindcss&logoColor=5B91A3" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/HTML-0A0C09?style=flat-square&logo=html5&logoColor=5B91A3" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-0A0C09?style=flat-square&logo=css&logoColor=5B91A3" alt="CSS" />
+<img src="https://img.shields.io/badge/Leaflet-0A0C09?style=flat-square&logo=leaflet&logoColor=5B91A3" alt="Leaflet" />
+<img src="https://img.shields.io/badge/Chart.js-0A0C09?style=flat-square&logo=chartdotjs&logoColor=5B91A3" alt="Chart.js" />
+
+**Backend**
+
+<img src="https://img.shields.io/badge/NestJS-0A0C09?style=flat-square&logo=nestjs&logoColor=5B91A3" alt="NestJS" />
+<img src="https://img.shields.io/badge/Prisma-0A0C09?style=flat-square&logo=prisma&logoColor=5B91A3" alt="Prisma" />
+<img src="https://img.shields.io/badge/Bun-0A0C09?style=flat-square&logo=bun&logoColor=5B91A3" alt="Bun" />
+
+**Tools**
+
+<img src="https://img.shields.io/badge/Git-0A0C09?style=flat-square&logo=git&logoColor=5B91A3" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-0A0C09?style=flat-square&logo=github&logoColor=5B91A3" alt="GitHub" />
+<img src="https://img.shields.io/badge/Biome-0A0C09?style=flat-square&logo=biome&logoColor=5B91A3" alt="Biome" />
+<img src="https://img.shields.io/badge/Lefthook-0A0C09?style=flat-square&logo=lefthook&logoColor=5B91A3" alt="Lefthook" />
+<img src="https://img.shields.io/badge/Vite-0A0C09?style=flat-square&logo=vite&logoColor=5B91A3" alt="Vite" />
+<img src="https://img.shields.io/badge/Figma-0A0C09?style=flat-square&logo=figma&logoColor=5B91A3" alt="Figma" />
+<img src="https://img.shields.io/badge/Claude-0A0C09?style=flat-square&logo=claude&logoColor=5B91A3" alt="Claude" />
+
+<br />
+
+### Say hi
+
+<a href="https://janryyy-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-5B91A3?style=flat-square&logo=vercel&logoColor=F5F5F5" alt="Portfolio" /></a>
+<a href="mailto:janry2218@gmail.com"><img src="https://img.shields.io/badge/Email-5B91A3?style=flat-square&logo=gmail&logoColor=F5F5F5" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/agno-janry/"><img src="https://img.shields.io/badge/LinkedIn-5B91A3?style=flat-square" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/janryagno"><img src="https://img.shields.io/badge/Instagram-5B91A3?style=flat-square&logo=instagram&logoColor=F5F5F5" alt="Instagram" /></a>
+<a href="https://www.facebook.com/PapaFrankuuu"><img src="https://img.shields.io/badge/Facebook-5B91A3?style=flat-square&logo=facebook&logoColor=F5F5F5" alt="Facebook" /></a>
